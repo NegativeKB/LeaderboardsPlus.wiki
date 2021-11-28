@@ -96,7 +96,7 @@ public class BlocksBrokenLeaderboard extends Leaderboard<UUID, Integer> {
         UUID uniqueId = player.getUniqueId();
         profileManager.createProfile(uniqueId);
 
-        blockStat.update(Collections.singletonList(uniqueId), true);
+        BlocksBrokenLeaderboard.getInstance().update(Collections.singletonList(uniqueId), true);
     }
 ```
 
