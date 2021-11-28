@@ -1,7 +1,7 @@
 # Notice
 Keep in mind the plugin only sorts the data, and does not provide the data.
 
-## Creating your Leaderboard class
+# Creating your Leaderboard class
 This is a simple form of how a Leaderboard class should look like.
 ```java
 public class BlocksBrokenLeaderboard extends Leaderboard<UUID, Integer> {
@@ -86,7 +86,7 @@ public class BlocksBrokenLeaderboard extends Leaderboard<UUID, Integer> {
 }
 ```
 
-## Join Listener
+# Join Listener
 ```java
     // It is recommended you add
     // the player to the leaderboard when they join.
@@ -100,7 +100,7 @@ public class BlocksBrokenLeaderboard extends Leaderboard<UUID, Integer> {
     }
 ```
 
-## Registering your Leaderboard
+# Registering your Leaderboard
 Note that `getDescription().getName()` will return the plugin's name.
 ```java
         BlocksBrokenLeaderboard blocksBrokenLeaderboard = new BlocksBrokenLeaderboard(this);
